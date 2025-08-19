@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>我的背景图网站</title>
+  <style>
+    /* 让背景图铺满全屏、固定、不重复 */
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: url("R-C.jpg") no-repeat center center fixed;
+      background-size: cover;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* 一个半透明卡片 */
+    .card {
+      background: rgba(0, 0, 0, 0.45);
+      padding: 2rem 3rem;
+      border-radius: 8px;
+      text-align: center;
+      backdrop-filter: blur(4px);
+    }
+
+    h1 {
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>欢迎来到我的网站</h1>
+    <p>背景图就是你提供的那张 :)</p>
+  </div>
+</body>
+</html>
